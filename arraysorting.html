@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+        <style>
+        
+        body { font-family: Arial; padding: 20px; }
+        
+        button { margin: 5px; padding: 8px 12px; }
+        
+        .box { margin-top: 10px; font-weight: bold; }
+        
+        </style>
+    </head>
+    <body>
+        <h2>Array Sorting</h2>
+
+        <p>Original marks:</p>
+        <div id="original" class="box"></div>
+
+        <button onclick="addBonus()">Add +5 Bonus</button>
+        <button onclick="sortAsc()">Sort Ascending</button>
+        <button onclick="sortDesc()">Sort Descending</button>
+
+        <p>Result:</p>
+        <div id="result" class="box"></div>
+
+        <script>
+            let marks=[45,78,62,90,55];
+
+            document.getElementById("original").innerText=marks.join(",");
+
+
+            function sortAsc(){
+                marks.sort(function(a,b){
+return a-b
+                });
+                document.getElementById("result").innerHTML=marks;
+
+            }
+
+            function sortDesc(){
+                marks.sort(function(a,b){
+                    return b-a;
+
+                });
+                document.getElementById("result").innerHTML =marks;
+            }
+        </script>
+    </body>
+</html>
